@@ -1,0 +1,7 @@
+PASS: Normal: multiple goals
+PASS: Normal: detour
+PASS: Edge: adjacent goal
+PASS: Edge: blocked goal
+PASS: Failure: unreachable goals
+PASS: Failure: no goals
+6/6 tests passed (all three algorithms checked).
