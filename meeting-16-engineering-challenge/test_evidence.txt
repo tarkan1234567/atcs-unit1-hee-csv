@@ -4,4 +4,5 @@ PASS: Edge: adjacent goal
 PASS: Edge: blocked goal
 PASS: Failure: unreachable goals
 PASS: Failure: no goals
-6/6 tests passed (all three algorithms checked).
+PASS: Edge: equal-distance goals
+7/7 tests passed (all three algorithms checked).
