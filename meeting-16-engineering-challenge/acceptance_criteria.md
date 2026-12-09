@@ -6,3 +6,7 @@
 - Missing or unreachable destinations return an explicit no-route result.
 - BFS and A* agree on optimal move count for each solvable test maze.
 - Six automated tests: >=2 normal, >=2 edge, >=2 failure.
+- Display successful routes without overwriting S, O, or walls.
+- Record move count, distinct processed nodes, and runtime for each algorithm.
+- A* uses the minimum Manhattan distance across all delivery locations.
+- Equally close reachable destinations are acceptable.
