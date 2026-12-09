@@ -1,19 +1,19 @@
 maze,algorithm,destination,found,moves,nodes_processed,max_to_explore,runtime_ms,notes
-warehouse_01_multiple.txt,DFS,,,,,,,
-warehouse_01_multiple.txt,BFS,,,,,,,
-warehouse_01_multiple.txt,A*,,,,,,,
-warehouse_02_adjacent.txt,DFS,,,,,,,
-warehouse_02_adjacent.txt,BFS,,,,,,,
-warehouse_02_adjacent.txt,A*,,,,,,,
-warehouse_03_blocked_goal.txt,DFS,,,,,,,
-warehouse_03_blocked_goal.txt,BFS,,,,,,,
-warehouse_03_blocked_goal.txt,A*,,,,,,,
-warehouse_04_unreachable.txt,DFS,,,,,,,
-warehouse_04_unreachable.txt,BFS,,,,,,,
-warehouse_04_unreachable.txt,A*,,,,,,,
-warehouse_05_no_goals.txt,DFS,,,,,,,
-warehouse_05_no_goals.txt,BFS,,,,,,,
-warehouse_05_no_goals.txt,A*,,,,,,,
-warehouse_06_detour.txt,DFS,,,,,,,
-warehouse_06_detour.txt,BFS,,,,,,,
-warehouse_06_detour.txt,A*,,,,,,,
+warehouse_01_multiple.txt,DFS,"(3, 15)",True,24,30,21,0.0305,Route found
+warehouse_01_multiple.txt,BFS,"(3, 15)",True,16,137,15,0.1194,Route found
+warehouse_01_multiple.txt,A*,"(3, 15)",True,16,41,27,0.1109,Route found
+warehouse_02_adjacent.txt,DFS,"(2, 17)",True,29,32,22,0.0333,Route found
+warehouse_02_adjacent.txt,BFS,"(10, 11)",True,1,3,6,0.0025,Route found
+warehouse_02_adjacent.txt,A*,"(10, 11)",True,1,2,4,0.0052,Route found
+warehouse_03_blocked_goal.txt,DFS,"(18, 17)",True,51,62,35,0.0635,Route found
+warehouse_03_blocked_goal.txt,BFS,"(4, 16)",True,18,160,19,0.1364,Route found
+warehouse_03_blocked_goal.txt,A*,"(4, 16)",True,18,85,39,0.1991,Route found
+warehouse_04_unreachable.txt,DFS,,False,,156,47,0.1595,No reachable goal
+warehouse_04_unreachable.txt,BFS,,False,,156,12,0.1401,No reachable goal
+warehouse_04_unreachable.txt,A*,,False,,156,19,0.2936,No reachable goal
+warehouse_05_no_goals.txt,DFS,,False,,0,0,0.0001,No goals
+warehouse_05_no_goals.txt,BFS,,False,,0,0,0.0001,No goals
+warehouse_05_no_goals.txt,A*,,False,,0,0,0.0001,No goals
+warehouse_06_detour.txt,DFS,"(2, 4)",True,8,9,18,0.0096,Route found
+warehouse_06_detour.txt,BFS,"(2, 4)",True,8,69,14,0.0645,Route found
+warehouse_06_detour.txt,A*,"(2, 4)",True,8,20,18,0.0508,Route found
