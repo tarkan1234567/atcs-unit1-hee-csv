@@ -60,6 +60,16 @@ def test_no_goals():
     results = check_case("warehouse_05_no_goals.txt", None)
     assert all(result.nodes_processed == 0 for result in results.values())
 
+def test_equal_distance():
+    grid = ["O.S.O"]
+    start = (0, 2)
+    goals = {(0, 0), (0, 4)}
+
+    for search in ALGORITHMS.values():
+        result = search(grid, start, goals)
+        assert result.path[0] == start
+        assert result.path[-1] in goals
+        assert result.moves == 2
 
 if __name__ == "__main__":
     cases = [
@@ -69,6 +79,7 @@ if __name__ == "__main__":
         ("Edge: blocked goal", test_blocked_goal),
         ("Failure: unreachable goals", test_unreachable),
         ("Failure: no goals", test_no_goals),
+        ("Edge: equal-distance goals", test_equal_distance),
     ]
     for name, test in cases:
         test()
